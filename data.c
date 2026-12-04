@@ -1,6 +1,8 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include <AVL.h>
+
 
 //fonction pour récupérer les informations des accidents d'un fichier vers un AVL acident
 _AVL_accident* getDataFromFile(const char* file_name){

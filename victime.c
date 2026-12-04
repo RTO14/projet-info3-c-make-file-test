@@ -15,6 +15,19 @@ typedef struct _Chainon_victime{ // 8 + 5*1 = 13 octets
     
 }_chainon_victime;
 
+//----------- fonction pour la partie victime
+int verif_param_victime(char type ,char genre ,int age ,char gravite ,char location){
+	int e = 0;
+	//compte le nombre d'erreur
+	//e += !(type==1||type==2||type==3);
+	//e += !(genre==1||genre==2||genre==3);
+	//e += !(gravite==1||gravite==2||gravite==3||gravite==4);
+	//e += !(location==1||location==2||location==3||location==4||location==10||location==11); avec les autre pour autre donc tout valeur est correct
+	e += !(age >= 0);
+	//renvoie 1 si il y a aucun erreur sinon 0 (= !e)
+	return !e;
+}
+
 _chainon_victime* cree_chainon_victime(char type ,char genre ,int age ,char gravite ,char location){
 	//veification des valeur d'initialisation du victime
 	if(!verif_param_victime(type ,genre ,age ,gravite ,location)){

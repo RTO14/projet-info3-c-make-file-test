@@ -13,7 +13,7 @@
  	while(1){
  	
      	char temp_year[5];
-     	char temp_collision_id = NULL;
+     	char* temp_collision_id = NULL;
      	char* cle = NULL;
      	
      	int e = 0;

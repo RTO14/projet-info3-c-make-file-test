@@ -7,7 +7,17 @@
 
   #define  anne_len 4 
 
-  typedef struct _AVL_Accident _AVL_accident;
+  //declaration de la structure AVL pour les accidents
+  typedef struct _AVL_Accident{ // 4*8 + 1 = 33 octets
+  	struct _AVL_Accident* fg;
+  	struct _AVL_Accident* fd;
+  	
+  	//donnée de l'accident
+  	_chainon_vehicule* vehicules;
+  	char* cle;
+  	
+  	char eq; // l'equilibre
+  }_AVL_accident;
 
   _AVL_accident* cree_AVL_accident(char* cle);
   _AVL_accident* ajout_vehicule_a_accident(_AVL_accident* accident ,_chainon_vehicule* vehicule);

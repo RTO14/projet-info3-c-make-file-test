@@ -1,6 +1,6 @@
 
 all exec:main.o
-	ggc $^ -o exec
+	gcc $^ -o exec
 
 main.o: main.c PLACE_DU_MORT.h CRASH_DATA.h data.h
 	gcc -c $< -o $@

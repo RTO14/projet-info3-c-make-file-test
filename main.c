@@ -7,8 +7,8 @@
 #define file_name_max_len 100
 
 void main(){
-	const char file_name[file_name_max_len] = "cy_crash_tech_big_shuffled.csv\0";
-	//const char file_name[file_name_max_len] = "cy_crash_tech_small_shuffled.csv\0";
+	//const char file_name[file_name_max_len] = "cy_crash_tech_big_shuffled.csv\0";
+	const char file_name[file_name_max_len] = "cy_crash_tech_small_shuffled.csv\0";
     _AVL_accident* a = NULL;
     printf("getting data\n");
     

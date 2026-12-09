@@ -3,7 +3,7 @@
 
   #include <stdio.h>
   #include <stdlib.h>
-  #include <AVL.h>
+  #include "AVL.h"
 
   void color(unsigned char r, unsigned char g, unsigned char b);
   void reset_color();

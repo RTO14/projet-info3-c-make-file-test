@@ -40,7 +40,7 @@
      			printf("erreur ,veuillez recommencez\n");
      		}
      	}
-        temp_collision_id[30] = '\0';
+
         flush_scanf();
         
     	cle = cree_cle(temp_year ,temp_collision_id);

@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include <AVL.h>
+#include "AVL.h"
 
 //----------- fonctions pour la partie mode PLACE_DU_MORT(bonus)
 void victimes_compter_copilote_mort(_chainon_victime* victimes ,int* nb_mort_total ,int* nb_copilote_mort){

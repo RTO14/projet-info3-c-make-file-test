@@ -34,7 +34,7 @@
      	while(!e){
      		printf("Veuillez entrez l'id de l'accident\n");
      		
-     		e = scanf(" %m",&temp_collision_id);
+     		e = scanf(" %ms",&temp_collision_id);
      		if(!e){
      			flush_scanf();
      			printf("erreur ,veuillez recommencez\n");

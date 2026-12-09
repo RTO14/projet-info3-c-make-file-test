@@ -1,39 +1,39 @@
 
 all exec:main.o
-  ggc $^ -o exec
+	ggc $^ -o exec
 
 main.o: main.c PLACE_DU_MORT.h CRASH_DATA.h data.h
-  gcc -c $< -o $@
+	gcc -c $< -o $@
 
 PLACE_DU_MORT.o: PLACE_DU_MORT.c AVL.h
-  gcc -c $< -o $@
+	gcc -c $< -o $@
 
 CRASH_DATA.o: CRASH_DATA.c AVL.h
-  gcc -c $< -o $@
+	gcc -c $< -o $@
 
 affichage.o: affichage.c AVL.h
-  gcc -c $< -o $@
+	gcc -c $< -o $@
 
 data.o: data.c AVL.h
-  gcc -c $< -o $@
+	gcc -c $< -o $@
 
 AVL.o: AVL.c accident.h cle_fonction.h
-  gcc -c $< -o $@
+	gcc -c $< -o $@
 
 cle_fonction.o: cle_fonction.c 
-  gcc -c $< -o $@
+	gcc -c $< -o $@
 
 accident.o: accident.c vehicule.h utile.h
-  gcc -c $< -o $@
+	gcc -c $< -o $@
 
 vehicule.o: vehicule.c victime.h utile.h
-  gcc -c $< -o $@
+	gcc -c $< -o $@
 
 victime.o: victime.c utile.h
-  gcc -c $< -o $@
+	gcc -c $< -o $@
 
 utile.o: utile.c
-  gcc -c $< -o $@
+	gcc -c $< -o $@
 
 
 

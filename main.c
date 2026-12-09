@@ -15,7 +15,7 @@ void main(){
     a = getDataFromFile(file_name);
    // a = creeRandomData(100,3,5);
     printf("finished getting data\n");
-	print_AVL_accident_interfixe(a);
+	//print_AVL_accident_interfixe(a);
     fonction_PLACE_DU_MORT(a);
     fonction_CRASH_DATA(a);
     a = free_AVL(a);

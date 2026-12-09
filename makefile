@@ -1,5 +1,5 @@
 
-all exec:main.o PLACE_DU_MORT.o CRASH_DATA.o affichage.o data.o cle_fonction.o accident.o vehicule.o victime.o utile.o
+all exec:main.o PLACE_DU_MORT.o CRASH_DATA.o affichage.o data.o AVL.o cle_fonction.o accident.o vehicule.o victime.o utile.o
 	gcc $^ -o exec
 
 main.o: main.c PLACE_DU_MORT.h CRASH_DATA.h data.h

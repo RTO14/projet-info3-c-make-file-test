@@ -3,6 +3,15 @@
 #include "utile.h"
 #define  anne_len 4 
 
+int get_char_len(char* c){
+	int len = 0;
+	while(*c != '\0'){
+		len++;
+		c++;
+	}
+	return len;
+}
+
 int get_id_collision_len(char* cle){
 	return get_char_len(cle + anne_len);
 }

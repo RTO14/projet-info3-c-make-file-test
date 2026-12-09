@@ -1,5 +1,5 @@
-#ifndef AVL_H 
-  #define AVL_H 
+#ifndef VICTIME_H 
+  #define VICTIME_H 
 
   #include <stdio.h>
   #include <stdlib.h>

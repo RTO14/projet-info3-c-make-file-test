@@ -5,7 +5,7 @@
   #include <stdlib.h>
   #include "utile.h"
 
-  struct _Chainon_victime;
+  typedef struct _Chainon_victime _chainon_victime;
 
   int verif_param_victime(char type ,char genre ,int age ,char gravite ,char location);
   _chainon_victime* cree_chainon_victime(char type ,char genre ,int age ,char gravite ,char location);

@@ -1,5 +1,5 @@
 
-all exec: PLACE_DU_MORT.o CRASH_DATA.o affichage.o data.o AVL.o cle_fonction.o accident.o vehicule.o victime.o utile.o year_data.o main.o
+all exec: PLACE_DU_MORT.o CRASH_DATA.o affichage.o data.o AVL.o cle_fonction.o accident.o vehicule.o victime.o utile.o year_data.o main.o age_data.o
 	gcc $^ -o exec
 
 
@@ -38,12 +38,15 @@ utile.o: utile.c
 
 
 
-main.o: main.c year_data.h CRASH_DATA.h PLACE_DU_MORT.h
+main.o: main.c year_data.h age_data.h data.h CRASH_DATA.h PLACE_DU_MORT.h
 	gcc -c $< -o $@
 
 year_data.o: year_data.c
 	gcc -c $< -o $@
 
+
+age_data.o: age_data.c
+	gcc -c $< -o $@
 
 
 

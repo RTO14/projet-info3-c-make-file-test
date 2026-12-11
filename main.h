@@ -7,7 +7,7 @@
   #include "PLACE_DU_MORT.h"
   #include "CRASH_DATA.h"
 
-  #define file_name_max_len 100
+  #define Taille_nom_max_fichier 100
 
   void main();
 

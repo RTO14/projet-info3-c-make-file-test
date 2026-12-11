@@ -41,7 +41,7 @@
      		}
      	}
 
-        flush_scanf();
+        //flush_scanf();
         
     	cle = cree_cle(temp_year ,temp_collision_id);
     	printf("\ncle : %s\n\n\n",cle);

@@ -80,7 +80,7 @@ int compare_cle(char* cle_A ,char* cle_B)/*return: 1:(A>B) 0:(A==B) -1:(A<B)*/{ 
 }
 
 char* cree_cle(char* annee ,char* collision_id){
-	int collision_id_len = trouve_id_collision_len(collision_id); //anne_len
+	int collision_id_len = trouve_char_len(collision_id); //anne_len
 	int taille_cle = collision_id_len + anne_len +1;
 	char* new = NULL;
 	new = malloc(taille_cle*sizeof(char));

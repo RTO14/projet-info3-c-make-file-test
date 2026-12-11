@@ -15,7 +15,7 @@ typedef struct _Chainon_age{
 	int age;
 }_chainon_age;
 
-void exit_if_null(void* p){
+static void exit_if_null(void* p){
 	if(!p){
 		printf("Erreur : allocation memoire impossible\n");
 		exit(1);
@@ -281,6 +281,7 @@ void age_menu(_chainon_age* ages){
 	}
 }
 
+/*
 int main(int argc, char** argv){
 	if(argc!=2){
 		printf("Usage : %s <fichier.csv>\n", argv[0]);
@@ -291,3 +292,4 @@ int main(int argc, char** argv){
 	ages=age_liberer(ages);
 	return 0;
 }
+*/

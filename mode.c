@@ -26,6 +26,7 @@ int main(int argc, char *argv[]){
 	else if(strcmp(argv[1], "CRASH_DATA") == 0){
 		_AVL_accident* data_AVL = NULL;
 		data_AVL = RecevoirInfoAccidentDuFicier(argv[2]);						/*Lancement de Crash Data si on detecte le mode dans le terminal*/
+		print_AVL_accident_interfixe(data_AVL);
 		fonction_CRASH_DATA(data_AVL);
 	}
 	else if(strcmp(argv[1], "PLACE_DU_MORT") == 0){

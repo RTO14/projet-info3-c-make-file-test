@@ -28,9 +28,9 @@ int main(int argc, char *argv[]){
 		fonction_CRASH_DATA(data_AVL);
 	}
 	else if(strcmp(argv[1], "PLACE_DU_MORT") == 0){
-    _AVL_accident* data_AVL = NULL;
+    	_AVL_accident* data_AVL = NULL;
 		data_AVL = RecevoirInfoAccidentDuFicier(argv[2]);	
-    fonction_PLACE_DU_MORT(data_AVL); 
+    	fonction_PLACE_DU_MORT(data_AVL); 
 	}
 	else{
 		printf("Erreur de frappe du mode");

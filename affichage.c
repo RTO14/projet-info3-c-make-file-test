@@ -4,16 +4,16 @@
 
 //----------- fonctions pour la partie affichage d'information sur la partie victime ,vehicule ,accident ,AVL
 //----pour changer la couleur des lettres dans le terminal
-void color(unsigned char r, unsigned char g, unsigned char b){    //r ,g ,b apartient à l'intervalle [0,255]
+void couleur(unsigned char r, unsigned char g, unsigned char b){    //r ,g ,b apartient à l'intervalle [0,255]
 	printf("\x1B[38;2;%d;%d;%dm", r, g, b);// r:red g:green b:blue
 }
-void reset_color(){// revenir a la couleur par defaut
+void reset_couleur(){// revenir a la couleur par defaut
 	printf("\x1B[0m");                                            
 }
 //----
 void print_victime_liste(_chainon_victime* victimes){
 	if(!victimes){
-		color(173,125,125);
+		couleur(173,125,125);
 		printf("             |victime : <empty>\n");
 		printf("             |________\n");
 		reset_color();
@@ -22,7 +22,7 @@ void print_victime_liste(_chainon_victime* victimes){
 	
 
 	_chainon_victime* p = victimes;
-	color(227,181,181);
+	couleur(227,181,181);
 	do{
 		printf("                  ||\n");
 		printf("                  ||\n");
@@ -36,22 +36,22 @@ void print_victime_liste(_chainon_victime* victimes){
 		printf("             |_______gravite :%d\n",p->gravite);
 		p = p->p_suivant;
 	}while(p);
-	reset_color();
+	reset_couleur();
 }
 
 void print_vehicule_liste(_chainon_vehicule* vehicules){
 	if(!vehicules){
-		color(177,201,224);
+		couleur(177,201,224);
 		printf("      |vehicule : NULL\n");
 		printf("      |_________\n");
-		reset_color();
+		reset_couleur();
 		return ;
 	}
 
 	_chainon_vehicule* p = vehicules;
 	
 	do{
-		color(128,155,181);
+		couleur(128,155,181);
 		printf("          ||\n");
 		printf("          ||\n");
 		printf("          \\/\n");
@@ -63,17 +63,17 @@ void print_vehicule_liste(_chainon_vehicule* vehicules){
 		print_victime_liste(p->victimes);
 		p = p->p_suivant;
 	}while(p);
-	reset_color();
+	reset_couleur();
 }
 void print_noeud_AVL_accident(_AVL_accident* a){
 	if(!a){
-		color(121,161,107);
+		couleur(121,161,107);
 		printf("|noeud_AVL : NULL\n");
-		reset_color();
+		reset_couleur();
 		return ;
 	}
 	
-	color(185,209,176);
+	couleur(185,209,176);
 	printf("|noeud_AVL(%p):\n",a);
 	printf("|     cle:%s\n",a->cle);
 	printf("|     eq:%d\n",a->eq);
@@ -81,7 +81,7 @@ void print_noeud_AVL_accident(_AVL_accident* a){
 	printf("|_____vehicules:\n");
 	
 	print_vehicule_liste(a->vehicules);
-	reset_color();
+	reset_couleur();
 }
 
 void print_AVL_accident_suffixe(_AVL_accident* a){

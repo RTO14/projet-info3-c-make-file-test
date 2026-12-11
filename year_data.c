@@ -71,7 +71,7 @@ static void menu(int tab[LONG][LARG]) {
     while (1) {
         printf("\n--- MENU YEAR_DATA (2005 - 2024) ---\n");
         printf("Entrez une annee entre 2005 et 2024 pour consulter les statistiques,\n");
-        printf("ou entrez 0 pour quitter : ");
+        printf("ou entrez 0 pour quitter : \n");
 
         if (scanf("%d", &choix) != 1) {
             printf("Saisie invalide. Fin de la consultation.\n");
@@ -96,12 +96,12 @@ int exec_YEAR_DATA(char* nom_fichier){
 	int tab[LONG][LARG] = {0};
 	ABR** tabid = calloc(LONG, sizeof(ABR*)); /*Je crée un tableau d'ABR pour stocker les ID croisés par année et contrer le problème d'ID qui ne sont pas croissants 1 à 1*/
 	if(tabid == NULL){
-	    printf("Erreur d'allocation du tableau d'ID");
+	    printf("Erreur d'allocation du tableau d'ID\n");
 	    return 1;;
 	}
 	FILE* fichier = fopen(nom_fichier, "r");
 	if(fichier == NULL){
-		printf("Erreur d'ouverture");
+		printf("Erreur d'ouverture\n");
 		free(tabid);
 		return 1;
 	}

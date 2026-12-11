@@ -22,7 +22,7 @@ int main(int argc, char *argv[]){
 		exec_YEAR_DATA(argv[2]);									/*Lancement de Year Data si on detecte le mode dans le terminal*/
 	}
 	else if(strcmp(argv[1], "AGE_DATA") == 0){
-		_chainon_age* ages=age_charger_fichier(argv[1]);
+		_chainon_age* ages=age_charger_fichier(argv[2]);
 		age_menu(ages);
 		ages=age_liberer(ages);
 	}

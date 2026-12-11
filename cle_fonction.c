@@ -3,7 +3,7 @@
 #include "utile.h"
 #define  anne_len 4 
 
-int get_char_len(char* c){
+int trouve_id_collision_len_char_len(char* c){
 	int len = 0;
 	while(*c != '\0'){
 		len++;
@@ -12,13 +12,13 @@ int get_char_len(char* c){
 	return len;
 }
 
-int get_id_collision_len(char* cle){
-	return get_char_len(cle + anne_len);
+int trouve_id_collision_len(char* cle){
+	return trouve_id_collision_len_char_len(cle + anne_len);
 }
 
 int compare_cle(char* cle_A ,char* cle_B)/*return: 1:(A>B) 0:(A==B) -1:(A<B)*/{ 		//"2005--------------------------------\0"
-	int len_A = get_id_collision_len(cle_A);
-	int len_B = get_id_collision_len(cle_B);
+	int len_A = trouve_id_collision_len_id_collision_len(cle_A);
+	int len_B = trouve_id_collision_len_id_collision_len(cle_B);
 	if(!(len_A && len_B)){
 		
 		printf("erreur de longueur de id_collision dans int compare_cle(...)\n");
@@ -80,7 +80,7 @@ int compare_cle(char* cle_A ,char* cle_B)/*return: 1:(A>B) 0:(A==B) -1:(A<B)*/{ 
 }
 
 char* cree_cle(char* annee ,char* collision_id){
-	int collision_id_len = get_char_len(collision_id); //anne_len
+	int collision_id_len = trouve_id_collision_len_char_len(collision_id); //anne_len
 	int taille_cle = collision_id_len + anne_len +1;
 	char* new = NULL;
 	new = malloc(taille_cle*sizeof(char));

@@ -77,7 +77,7 @@ void print_noeud_AVL_accident(_AVL_accident* a){
 	printf("|noeud_AVL(%p):\n",a);
 	printf("|     cle:%s\n",a->cle);
 	printf("|     eq:%d\n",a->eq);
-	printf("|     fg: %p			|_fg: %p\n",a->fg,a->fd);
+	printf("|     fg: %p			|_fd: %p\n",a->fg,a->fd);
 	printf("|_____vehicules:\n");
 	
 	print_vehicule_liste(a->vehicules);

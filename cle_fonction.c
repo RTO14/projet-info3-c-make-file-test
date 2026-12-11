@@ -3,7 +3,7 @@
 #include "utile.h"
 #define  anne_len 4 
 
-int get_id_collision_len_char_len(char* c){
+int get_id_collision_len(char* c){
 int get_id_collision_len(char* cle);
 
 int trouve_id_collision_len_char_len(char* c){

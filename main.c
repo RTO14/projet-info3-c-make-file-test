@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include "year_data.h"
+#include "age_data.h"
 #include "data.h"
 #include "CRASH_DATA.h"
 #include "PLACE_DU_MORT.h"
@@ -21,7 +22,9 @@ int main(int argc, char *argv[]){
 		exec_YEAR_DATA(argv[2]);									/*Lancement de Year Data si on detecte le mode dans le terminal*/
 	}
 	else if(strcmp(argv[1], "AGE_DATA") == 0){
-		printf("Age\n");
+		_chainon_age* ages=age_charger_fichier(argv[1]);
+		age_menu(ages);
+		ages=age_liberer(ages);
 	}
 	else if(strcmp(argv[1], "CRASH_DATA") == 0){
 		_AVL_accident* data_AVL = NULL;

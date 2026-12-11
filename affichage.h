@@ -5,8 +5,8 @@
   #include <stdlib.h>
   #include "AVL.h"
 
-  void color(unsigned char r, unsigned char g, unsigned char b);
-  void reset_color();
+  void couleur(unsigned char r, unsigned char g, unsigned char b);
+  void reset_couleur();
   void print_victime_liste(_chainon_victime* victimes);
   void print_vehicule_liste(_chainon_vehicule* vehicules);
   void print_noeud_AVL_accident(_AVL_accident* a);

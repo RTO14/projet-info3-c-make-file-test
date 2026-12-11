@@ -5,7 +5,7 @@
 
 
 //fonction pour récupérer les informations des accidents d'un fichier vers un AVL acident
-_AVL_accident* getDataFromFile(const char* file_name){
+_AVL_accident* RecevoirInfoAccidentDuFicier(const char* file_name){
 
     _AVL_accident* data_AVL = NULL;
 /*

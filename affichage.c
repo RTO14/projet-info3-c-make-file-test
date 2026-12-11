@@ -16,7 +16,7 @@ void print_victime_liste(_chainon_victime* victimes){
 		couleur(173,125,125);
 		printf("             |victime : <empty>\n");
 		printf("             |________\n");
-		reset_color();
+		reset_couleur();
 		return ;
 	}
 	
